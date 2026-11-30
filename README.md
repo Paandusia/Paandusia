@@ -1,7 +1,10 @@
 ## About me 🤍
-Hi, I'm Paandusia and I love cats :p
+Hi, I'm Paandusia and I love cats and red pandas :p
+
+## Socials:
 
 
+<img width="100%" src="https://vercel.app"/>
 
 
 
