@@ -14,8 +14,6 @@ Hi, I'm Paandusia and I love cats and red pandas :p
 
 
 
-
-
 <!--
 **Paandusia/Paandusia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
