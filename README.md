@@ -4,7 +4,7 @@ Hi, I'm Paandusia and I love cats and red pandas :p
 ## Socials:
 
 
-<img width="100%" src="https://vercel.app"/>
+<img alt="Static Badge" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=7A2222&color=AB3030&link=https%3A%2F%2Fwww.instagram.com%2Ftrixieqs%2F">
 
 
 
