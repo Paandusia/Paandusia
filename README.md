@@ -4,7 +4,9 @@ Hi, I'm Paandusia and I love cats and red pandas :p
 ## Socials:
 <!-- <img alt="Static Badge" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=7A2222&color=AB3030&link=https://www.instagram.com/trixieqs"> -->
 <div>
-  <img alt="Static Badge" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=7A2222&color=AB3030&link=https%3A%2F%2Fwww.instagram.com%2Ftrixieqs%2F">
+  <a href="https://www.instagram.com/trixieqs/" content="_blank">
+    <img alt="Static Badge" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=7A2222&color=AB3030">
+  </a>
 </div>
 
 
