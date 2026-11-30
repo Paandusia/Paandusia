@@ -3,7 +3,7 @@ Hi, I'm Paandusia and I love cats and red pandas :p
 
 ## Socials:
 <!-- <img alt="Static Badge" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=7A2222&color=AB3030&link=https://www.instagram.com/trixieqs"> -->
-<div>
+<div align="center">
   <a href="https://www.instagram.com/trixieqs/" target="_blank">
     <img alt="Instagram: trixieqs" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=7A2222&color=AB3030">
   </a>
